@@ -1,1 +1,30 @@
-# sensor-irrigation-classifier2
+# Sensor-Based Irrigation Classification | طبقه‌بندی نیاز آبیاری با حسگر
+
+**Proposed GitHub repository name:** `sensor-irrigation-classifier`
+
+## Purpose | هدف
+Train a Random Forest classifier to predict irrigation need from soil moisture, temperature, and light.
+
+طبقه‌بندی نیاز آبیاری با حسگر: این مخزن یک نمونهٔ مستقل مبتنی بر یک سلول کد استخراج‌شده است؛ برای شرح کوتاه فارسی، هدف پروژه را در عنوان بالا ببینید.
+
+## Prerequisites | پیش‌نیازها
+Python 3.9+; pandas; scikit-learn.
+
+## Install | نصب
+Use Python 3 and Jupyter. Install the packages listed in `requirements.txt` with:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+پایتون و Jupyter را نصب کنید؛ سپس وابستگی‌های `requirements.txt` را با دستور بالا نصب کنید. برخی وابستگی‌ها اختیاری یا وابسته به سیستم‌عامل/سخت‌افزار هستند.
+
+## Run | اجرا
+Run the sample-data notebook first if desired, then execute this notebook in the same working directory.
+
+فایل `notebook.ipynb` را در Jupyter باز کنید و یک سلول کد آن را اجرا کنید. ورودی‌ها و مسیرهای لازم در بخش محدودیت‌ها آمده‌اند.
+
+## Limitations and input assets | محدودیت‌ها و ورودی‌ها
+Requires sensor_data.csv with soil_moisture, temperature, light, and water columns. A 10-row example generator is a separate project. Small samples do not support reliable generalization.
+
+این نمونه‌ها صرفاً آموزشی‌اند و اجرای انتها‌به‌انتها در این بسته تضمین یا تأیید نشده است. ورودی/دادهٔ تخصصی یا سخت‌افزار در صورت نیاز باید جداگانه فراهم شود.
